@@ -18,7 +18,7 @@
   const slidePrev = document.getElementById('tpu-slide-prev');
   const slideNext = document.getElementById('tpu-slide-next');
   const slideCounter = document.getElementById('tpu-slide-page');
-  const slideCount = 25;
+  const slideCount = 23;
   let slidePage = 1;
   let language = 'zh';
   try { language = localStorage.getItem('wenbo-site-language') === 'en' ? 'en' : 'zh'; } catch (_) {}
@@ -156,7 +156,7 @@
   function updateSlideLabels() {
     const pageLabel = language === 'en' ? `Slide ${slidePage} of ${slideCount}` : `第 ${slidePage} 页，共 ${slideCount} 页`;
     const openLabel = language === 'en' ? `Open slide ${slidePage} in PDF` : `在 PDF 中打开第 ${slidePage} 页`;
-    slideImage.alt = `Trade Policy Uncertainty and the Chilean Peso — ${pageLabel}`;
+    slideImage.alt = `U.S. Trade Policy Uncertainty and Mexican Peso Repricing — ${pageLabel}`;
     slideCounter.textContent = `${slidePage} / ${slideCount}`;
     slideCounter.setAttribute('aria-label', pageLabel);
     slideLink.setAttribute('aria-label', openLabel);
@@ -164,14 +164,14 @@
   }
   function showSlide(page) {
     slidePage = Math.max(1, Math.min(slideCount, page));
-    slideImage.src = `assets/tpu-slides-202611/page-${String(slidePage).padStart(2, '0')}.jpg`;
-    slideLink.href = `assets/wenbo-chen-tpu-slides-202611.pdf#page=${slidePage}`;
+    slideImage.src = `assets/mxn-slides-20261130/page-${String(slidePage).padStart(2, '0')}.jpg`;
+    slideLink.href = `assets/wenbo-chen-mxn-slides-20261130.pdf#page=${slidePage}`;
     slidePrev.disabled = slidePage === 1;
     slideNext.disabled = slidePage === slideCount;
     updateSlideLabels();
     if (slidePage < slideCount) {
       const nextImage = new Image();
-      nextImage.src = `assets/tpu-slides-202611/page-${String(slidePage + 1).padStart(2, '0')}.jpg`;
+      nextImage.src = `assets/mxn-slides-20261130/page-${String(slidePage + 1).padStart(2, '0')}.jpg`;
     }
   }
   function setLanguage(value) {
