@@ -164,89 +164,12 @@ html[lang="en"] :is(#education, #experience) .timeline-date {
 }
 .contact-cat-track {
   position: relative;
-  height: 76px;
-  margin: -8px 26px 4px;
-  overflow: hidden;
+  height: 168px;
+  margin: -6px 26px 4px;
   pointer-events: none;
-  color: var(--ink);
 }
-.contact-cat-patrol {
-  position: absolute;
-  inset: 0 88px 0 0;
-  animation: cat-patrol 18s linear infinite;
-}
-.contact-cat-facing {
-  width: 88px;
-  height: 66px;
-  animation: cat-turn 18s steps(1, end) infinite;
-}
-.contact-cat { display: block; width: 88px; height: 66px; }
-.cat-torso { animation: cat-bob .65s ease-in-out infinite; }
-.cat-leg { transform-box: fill-box; transform-origin: 50% 0%; }
-.cat-leg-near { animation: cat-step .65s ease-in-out infinite alternate; }
-.cat-leg-far { animation: cat-step .65s ease-in-out -.65s infinite alternate; }
-.cat-tail {
-  transform-box: fill-box;
-  transform-origin: 100% 100%;
-  animation: cat-tail-sway 1.6s ease-in-out infinite alternate;
-}
-.contact-cat-track[data-feeding] .contact-cat-patrol {
-  animation: none;
-  transform: translateX(var(--cat-position));
-}
-.contact-cat-track[data-feeding] .contact-cat-facing {
-  animation: none;
-  transform: scaleX(var(--cat-direction));
-}
-.contact-cat-track[data-feeding="eating"] :is(.cat-torso, .cat-leg) {
-  animation-play-state: paused;
-}
-.contact-cat-track[data-feeding="eating"] .cat-head {
-  transform-box: fill-box;
-  transform-origin: 0 85%;
-  animation: cat-eat .34s ease-in-out infinite alternate;
-}
-.cat-food {
-  position: absolute;
-  top: 52px;
-  display: flex;
-  gap: 2px;
-  transform: translateX(-50%);
-}
-.cat-pellet {
-  width: 5px;
-  height: 4px;
-  border-radius: 45%;
-  background: #a16b3c;
-  box-shadow: inset 0 1px #d8a56f;
-}
-@keyframes cat-eat {
-  from { transform: translate(4px, 15px) rotate(16deg); }
-  to { transform: translate(4px, 19px) rotate(23deg); }
-}
-@keyframes cat-patrol {
-  0%, 7% { transform: translateX(0); }
-  43%, 55% { transform: translateX(100%); }
-  93%, 100% { transform: translateX(0); }
-}
-@keyframes cat-turn {
-  0% { transform: scaleX(1); }
-  50% { transform: scaleX(-1); }
-  98% { transform: scaleX(1); }
-}
-@keyframes cat-bob { 50% { transform: translateY(-1.5px); } }
-@keyframes cat-step {
-  from { transform: rotate(-10deg); }
-  to { transform: rotate(10deg); }
-}
-@keyframes cat-tail-sway {
-  from { transform: rotate(-6deg); }
-  to { transform: rotate(8deg); }
-}
+.contact-cat-canvas { display: block; width: 100%; height: 100%; }
 @media (max-width: 650px) {
-  .contact-cat-track { margin-inline: 18px; height: 70px; }
-}
-@media (prefers-reduced-motion: reduce) {
-  .contact-cat-track * { animation: none !important; }
+  .contact-cat-track { margin-inline: 18px; height: 155px; }
 }
 @media print { .contact-cat-track, .cat-feed-button { display: none; } }

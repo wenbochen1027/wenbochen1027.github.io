@@ -18,8 +18,9 @@
   <meta name="theme-color" content="#f5f6f8">
   <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
   <script>try{document.documentElement.dataset.theme=localStorage.getItem("wenbo-site-theme")==="dark"?"dark":"light"}catch(_){document.documentElement.dataset.theme="light"}</script>
-  <link rel="stylesheet" href="./assets/style.css?v=mxn-20261130">
-  <script defer src="./assets/site.js?v=mxn-20261130"></script>
+  <link rel="stylesheet" href="./assets/style.css?v=cat-20261203">
+  <script defer src="./assets/site.js?v=cat-20261203"></script>
+  <script defer src="./assets/contact-cat.js?v=20261203"></script>
 </head>
 <body>
 <div class="page-preferences" role="group" aria-label="页面设置" data-label-zh="页面设置" data-label-en="Page preferences">
@@ -104,29 +105,7 @@
 <span class="visually-hidden" id="cat-feed-status" role="status"></span>
 </div><div class="contact-links"><a class="email-link" href="mailto:jarvan1027@gmail.com">jarvan1027@gmail.com<span aria-hidden="true">↗</span></a><div class="contact-secondary"><button class="copy-email" id="copy-email" type="button" data-zh="复制邮箱" data-en="Copy email">复制邮箱</button><a class="icon-link contact-linkedin" href="https://www.linkedin.com/in/chen-wenbo/" target="_blank" rel="noopener noreferrer" data-label-zh="领英" data-label-en="LinkedIn" aria-label="领英" title="领英"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path fill-rule="evenodd" d="M3 2h18a1 1 0 0 1 1 1v18a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V3a1 1 0 0 1 1-1Zm2.4 7.2h3.1v10H5.4Zm1.55-4.8a1.8 1.8 0 1 0 0 3.6 1.8 1.8 0 0 0 0-3.6Zm3.55 4.8h3v1.4c.5-.9 1.5-1.7 3.1-1.7 3.1 0 3.6 2 3.6 4.6v5.7h-3.1v-5.1c0-1.2 0-2.5-1.5-2.5s-1.9 1.2-1.9 2.4v5.2h-3.2Z" clip-rule="evenodd"/></svg></a><span class="copy-feedback" id="copy-feedback" role="status" aria-live="polite"></span></div></div></div>
 <div class="contact-cat-track" aria-hidden="true">
-  <div class="contact-cat-patrol"><div class="contact-cat-facing">
-    <svg class="contact-cat" viewBox="0 0 120 90" xmlns="http://www.w3.org/2000/svg" focusable="false">
-      <ellipse cx="63" cy="81" rx="39" ry="3" fill="currentColor" opacity=".09"/>
-      <g class="cat-tail"><path d="M32 53C9 52 8 30 17 19" fill="none" stroke="#bd793f" stroke-width="9" stroke-linecap="round"/></g>
-      <g class="cat-leg cat-leg-far"><path d="M43 57L38 76H45M76 57L82 76H89" fill="none" stroke="#bd793f" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/></g>
-      <g class="cat-torso">
-        <ellipse cx="59" cy="51" rx="32" ry="19" fill="#dfa15f"/>
-        <path d="M44 36L48 44M55 33L59 42M67 34L70 42" stroke="#bd793f" stroke-width="4" stroke-linecap="round"/>
-        <g class="cat-head">
-          <path d="M74 39L73 14L88 23L100 12L105 39Z" fill="#dfa15f" stroke="#bd793f" stroke-width="2" stroke-linejoin="round"/>
-          <path d="M77 20L78 31L85 25M98 19L91 26L101 31" fill="#efbbac"/>
-          <ellipse cx="91" cy="38" rx="20" ry="17" fill="#dfa15f"/>
-          <ellipse cx="102" cy="45" rx="10" ry="7" fill="#f6e7cf"/>
-          <path d="M91 33Q95 29 98 33" fill="none" stroke="#42372f" stroke-width="2" stroke-linecap="round"/>
-          <path d="M108 40L114 42L109 45Z" fill="#845a50"/>
-          <path d="M104 47L116 49M104 44L117 44" stroke="#845a50" stroke-width="1.2" stroke-linecap="round"/>
-        </g>
-        <path d="M78 50L93 54" stroke="#446b8a" stroke-width="4" stroke-linecap="round"/>
-        <circle cx="87" cy="56" r="3" fill="#d7b770"/>
-      </g>
-      <g class="cat-leg cat-leg-near"><path d="M39 60L44 77H51M80 59L75 77H82" fill="none" stroke="#dfa15f" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/><path d="M44 77H51M75 77H82" stroke="#f6e7cf" stroke-width="7" stroke-linecap="round"/></g>
-    </svg>
-  </div></div>
+  <canvas class="contact-cat-canvas"></canvas>
 </div></section>
 <footer class="footer"><div>© 2026 Wenbo Chen</div><a href="#home" class="back-top" aria-label="Back to top">↑</a></footer>
 </main>
